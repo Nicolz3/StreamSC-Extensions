@@ -1,6 +1,6 @@
 /**
  * StreamSC Provider: StreamingCommunity
- * Site: https://streamingcommunityz.mov
+ * Site: https://streamingcommunityz.racing
  *
  * Il sito espone i dati tramite Inertia (attributo data-page nell'HTML SSR).
  * Questo provider non usa il DOM: estrae il JSON, risolve la pagina watch/iframe
@@ -9,9 +9,9 @@
 
 "use strict";
 
-const BASE_URL = "https://streamingcommunityz.mov";
+const BASE_URL = "https://streamingcommunityz.racing";
 const PROVIDER_ID = "streamingcommunity";
-const DEFAULT_CDN = "https://cdn.streamingcommunityz.mov";
+const DEFAULT_CDN = "https://cdn.streamingcommunityz.racing";
 
 const DEFAULT_HEADERS = {
     "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1",
