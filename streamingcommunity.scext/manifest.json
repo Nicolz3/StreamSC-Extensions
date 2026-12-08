@@ -1,10 +1,10 @@
 {
   "id": "streamingcommunity",
   "name": "StreamingCommunity",
-  "version": "47",
+  "version": "48",
   "description": "Film e serie TV da StreamingCommunity",
   "language": "it",
-  "baseUrl": "https://streamingcommunityz.racing",
+  "baseUrl": "https://streamingcommunityz.place",
   "types": [
     "TvSeries",
     "Movie",
@@ -13,7 +13,7 @@
   ],
   "status": 1,
   "author": "biglie",
-  "iconUrl": "https://streamingcommunityz.racing/apple-touch-icon.png?v=2",
+  "iconUrl": "https://streamingcommunityz.place/apple-touch-icon.png?v=2",
   "capabilities": {
     "hasMainPage": true,
     "hasSearch": true,
