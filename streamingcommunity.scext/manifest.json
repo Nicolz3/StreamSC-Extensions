@@ -1,10 +1,10 @@
 {
   "id": "streamingcommunity",
   "name": "StreamingCommunity",
-  "version": "50",
+  "version": "51",
   "description": "Film e serie TV da StreamingCommunity",
   "language": "it",
-  "baseUrl": "https://streamingcommunityz.meme",
+  "baseUrl": "https://streamingcommunityz.eat",
   "types": [
     "TvSeries",
     "Movie",
@@ -13,7 +13,7 @@
   ],
   "status": 1,
   "author": "biglie",
-  "iconUrl": "https://streamingcommunityz.meme/apple-touch-icon.png?v=2",
+  "iconUrl": "https://streamingcommunityz.eat/apple-touch-icon.png?v=2",
   "capabilities": {
     "hasMainPage": true,
     "hasSearch": true,
