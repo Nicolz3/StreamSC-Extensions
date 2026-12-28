@@ -1,6 +1,6 @@
 /**
  * StreamSC Provider: StreamingCommunity
- * Site: https://streamingcommunityz.giving
+ * Site: https://streamingcommunityz.lighting
  *
  * Il sito espone i dati tramite Inertia (attributo data-page nell'HTML SSR).
  * Questo provider non usa il DOM: estrae il JSON, risolve la pagina watch/iframe
@@ -9,9 +9,9 @@
 
 "use strict";
 
-const BASE_URL = "https://streamingcommunityz.giving";
+const BASE_URL = "https://streamingcommunityz.lighting";
 const PROVIDER_ID = "streamingcommunity";
-const DEFAULT_CDN = "https://cdn.streamingcommunityz.giving";
+const DEFAULT_CDN = "https://cdn.streamingcommunityz.lighting";
 
 const DEFAULT_HEADERS = {
     "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1",
